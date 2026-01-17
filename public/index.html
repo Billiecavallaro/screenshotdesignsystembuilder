@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System Builder</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: white;
+        }
+        nav {
+            background-color: white;
+            border-bottom: 1px solid #E5E5E5;
+            padding: 16px 24px;
+        }
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 100%;
+        }
+        nav h1 {
+            font-size: 24px;
+            font-weight: normal;
+            color: black;
+            text-transform: lowercase;
+            margin: 0;
+        }
+        nav button {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+        }
+        .main-content {
+            display: flex;
+            flex: 1;
+            min-height: calc(100vh - 80px);
+        }
+        .hero-section {
+            flex: 2;
+            background: linear-gradient(135deg, #87CEEB 0%, #B0E0E6 100%);
+            position: relative;
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+        }
+        .hero-section .cloud {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.2;
+        }
+        .cloud-1 {
+            top: 80px;
+            left: 80px;
+            width: 128px;
+            height: 128px;
+            filter: blur(40px);
+        }
+        .cloud-2 {
+            top: 160px;
+            right: 128px;
+            width: 96px;
+            height: 96px;
+            filter: blur(40px);
+        }
+        .cloud-3 {
+            bottom: 128px;
+            left: 160px;
+            width: 160px;
+            height: 160px;
+            filter: blur(40px);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .hero-top {
+            margin-bottom: 32px;
+        }
+        .hero-top p {
+            color: white;
+            font-size: 18px;
+            font-weight: 300;
+            margin: 0;
+        }
+        .hero-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .upload-area {
+            border: 4px dashed white;
+            border-radius: 12px;
+            padding: 64px;
+            cursor: pointer;
+            background-color: rgba(255, 255, 255, 0.1);
+            text-align: center;
+            transition: all 0.3s;
+        }
+        .upload-area:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            transform: scale(1.02);
+        }
+        .upload-area p {
+            color: white;
+            margin: 0;
+        }
+        .upload-area p:first-child {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+        .upload-area p:last-child {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .hero-bottom {
+            margin-top: auto;
+        }
+        .hero-bottom h1 {
+            font-size: 72px;
+            font-weight: 300;
+            color: white;
+            text-transform: lowercase;
+            margin: 0;
+        }
+        .sidebar {
+            flex: 1;
+            background-color: #FF6B35;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .badge {
+            background-color: white;
+            border-radius: 8px;
+            padding: 12px 24px;
+            margin-bottom: 24px;
+        }
+        .badge span {
+            color: black;
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+        .sidebar p {
+            color: white;
+            font-size: 20px;
+            text-align: center;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <h1>design system builder</h1>
+            <button>🔍</button>
+        </div>
+    </nav>
+    
+    <div class="main-content">
+        <div class="hero-section">
+            <div class="cloud cloud-1"></div>
+            <div class="cloud cloud-2"></div>
+            <div class="cloud cloud-3"></div>
+            
+            <div class="hero-content">
+                <div class="hero-top">
+                    <p>Build your design system from a screenshot™</p>
+                </div>
+                
+                <div class="hero-center">
+                    <div class="upload-area">
+                        <p>Drag & drop a screenshot</p>
+                        <p>or click to browse</p>
+                    </div>
+                </div>
+                
+                <div class="hero-bottom">
+                    <h1>design system builder</h1>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sidebar">
+            <div class="badge">
+                <span>Ready</span>
+            </div>
+            <p>Upload a screenshot to extract your design system</p>
+        </div>
+    </div>
+</body>
+</html>
+
